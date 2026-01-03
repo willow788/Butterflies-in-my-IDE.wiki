@@ -449,4 +449,4 @@ Before asking for help, try:
 
 ---
 
-**Still stuck?  Open an issue on GitHub! ** 🦋
+**Still stuck?  Open an issue on GitHub!** 🦋
